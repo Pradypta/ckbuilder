@@ -23,10 +23,11 @@ CKBuilders is a three-month programme that takes developers from CKB fundamental
 
 ```
 .
-├── logs/              # Weekly reports
-│   ├── images/        # Screenshots used in the reports
-│   ├── week_01.md
-│   ├── week_02.md
+├── logs/                            # Weekly reports
+│   ├── week_01/
+│   │   ├── ckb_weekly_record_w1.md  # Week 1 report
+│   │   └── images/                  # Screenshots used in the report
+│   ├── week_02/
 │   └── ...
 ├── projects/          # Exercise code and my own application
 └── README.md
@@ -49,18 +50,18 @@ Based on the CKBuilder Handbook.
 
 ### Introduction
 
-- [ ] Introduction to Nervos CKB
-- [ ] Quick start: dev environment with OffCKB
-- [ ] CKB Academy lessons 1 & 2
-- [ ] Introduction to Script (smart contracts)
+- [x] Introduction to Nervos CKB
+- [x] Quick start: dev environment with OffCKB
+- [x] CKB Academy lessons 1 & 2
+- [x] Introduction to Script (smart contracts)
 
 ### Beginner
 
-- [ ] Transfer CKB
-- [ ] Store Data on Cell
-- [ ] Create Fungible Token
-- [ ] Create DOB (digital object)
-- [ ] Build a Simple Lock
+- [x] Transfer CKB
+- [x] Store Data on Cell
+- [x] Create Fungible Token
+- [x] Create DOB (digital object)
+- [x] Build a Simple Lock
 - [ ] CCC (Common Chain Connector): App, Playground, examples
 - [ ] Payment channels: Fiber Network / Perun
 
@@ -88,9 +89,9 @@ Based on the CKBuilder Handbook.
 
 One report every week, posted for the week just finished, with screenshots as proof of progress.
 
-| Week | Date | Report |
-| ---- | ---- | ------ |
-| 1    | -    | -      |
+| Week | Date       | Report                                           |
+| ---- | ---------- | ------------------------------------------------ |
+| 1    | 12-05-2026 | [Week 1](./logs/week_01/ckb_weekly_record_w1.md) |
 
 ## Resources
 
