@@ -1,2 +1,8 @@
 # Cloned tutorial repos (have their own git history)
 docs.nervos.org/
+
+# Rust build output
+target/
+
+# Large RPC dumps
+genesis_block.json

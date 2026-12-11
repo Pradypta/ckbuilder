@@ -92,6 +92,7 @@ One report every week, posted for the week just finished, with screenshots as pr
 | Week | Date       | Report                                           |
 | ---- | ---------- | ------------------------------------------------ |
 | 1    | 12-05-2026 | [Week 1](./logs/week_01/ckb_weekly_record_w1.md) |
+| 2    | 12-12-2026 | [Week 2](./logs/week_02/ckb_weekly_record_w2.md) |
 
 ## Resources
 
