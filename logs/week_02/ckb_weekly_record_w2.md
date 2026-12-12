@@ -1,7 +1,7 @@
 ## Builder Track Weekly Report — Week 2
 
 **Name:** Socha Pradypta  
-**Week Ending:** 12-12-2026
+**Week Ending:** 12-13-2026
 
 ### Courses Completed
 
