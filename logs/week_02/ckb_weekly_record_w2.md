@@ -36,12 +36,11 @@ Coming from Dart/Flutter, these were the things that stood out:
 
 **Common concepts (Ch. 3)**
 
-- **Variables are immutable by default.** `let x = 5;` can't change; I need `let mut x = 5;` to change it. This is the opposite of Dart, where `var` can change and `final` can't
-- **Shadowing:** I can declare `let x` again with the same name, even with a different type
-- **Data types:** scalar types (integers like `i32`/`u64`, floats, `bool`, `char`) and compound types (tuples and arrays). Rust usually infers the type, but it's always statically typed
-- **Functions:** declared with `fn`, names in `snake_case`, and parameter types are required. The last expression **without a semicolon** is the return value
-- **Comments:** `//` for normal comments, `///` for doc comments
-- **Control flow:** `if` is an expression, so `let n = if ok { 1 } else { 0 };` works. Loops are `loop`, `while` and `for` (`for i in 0..5`)
+- **Immutable by default:** `let x = 5;` can't change, `let mut x = 5;` can (opposite of Dart's `var`/`final`)
+- **Shadowing:** re-declaring `let x` is allowed, even with a new type
+- **Types:** scalars (`i32`, `u64`, floats, `bool`, `char`) and compounds (tuples, arrays)
+- **Functions:** `fn`, `snake_case`, typed params; last expression without `;` is returned
+- **Control flow:** `if` is an expression; loops are `loop`, `while`, `for i in 0..5`
 
 This made the SDK code much easier to read, e.g. what `let mut ckb_client` means and why `main.rs` starts with `fn main()`.
 
